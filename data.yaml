@@ -1,0 +1,14 @@
+# data.yaml
+
+# 1. 数据集根目录 (绝对路径)
+path: D:/code_repo/yBtCrawler/src/captcha/captcha_dataset/yolo_dataset
+
+# 2. 训练、验证、测试集的相对路径
+# YOLO会自动寻找 path/train/images 和 path/train/labels
+train: train/images
+val: val/images
+test: test/images
+
+# 3. 类别配置
+nc: 1           # 只有一类
+names: ['gap']  # 类别名称
